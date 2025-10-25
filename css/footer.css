@@ -1,0 +1,90 @@
+footer {
+  background: rgba(0, 0, 0, 0.95);
+  padding: 50px 20px;
+  border-radius: 20px;
+  color: white;
+  margin-top: 60px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 35px;
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.footer-column h3 {
+  font-size: 1.5rem;
+  margin-bottom: 18px;
+  color: #f39c12;
+  position: relative;
+}
+
+.footer-column h3::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 2px;
+  background: #f39c12;
+  margin-top: 5px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+  color: #dddddd;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #3498db;
+}
+
+.social-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.social-links a {
+  width: 38px;
+  height: 38px;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: 0.3s ease-in-out;
+}
+
+.social-links a:hover {
+  background: #3498db;
+  transform: scale(1.1);
+}
+
+footer p {
+  margin: 10px 0;
+  font-size: 0.95rem;
+}
+
+.copyright {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+  color: #aaa;
+  font-size: 0.9rem;
+  text-align: center;
+}

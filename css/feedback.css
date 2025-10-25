@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #71bee2, #6b7cdd);
+  color: #fff;
+  line-height: 1.6;
+  min-height: 100vh;
+  padding: 20px;
+  background-attachment: fixed;
+}
+
+.container-feedback {
+  background-color: #fff;
+  margin-top: 10rem;
+  margin-left: 20rem;
+  padding: 30px;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.container-feedback h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.container-feedback label,
+.container-feedback b {
+  display: block;
+  margin: 10px 0 5px;
+  color: #444;
+  font-weight: bold;
+}
+
+.container-feedback input,
+.container-feedback select,
+.container-feedback textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  font-size: 14px;
+}
+
+.container-feedback textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.container-feedback button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  background-color: #00796b;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.container-feedback button:hover {
+  background-color: #005f56;
+}

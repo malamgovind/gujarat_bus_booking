@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #71bee2, #4153bb);
+  color: #fff;
+  line-height: 1.6;
+  min-height: 100vh;
+  padding: 20px 20px 20px 20px;
+  /* margin-top: 10rem; */
+  /* padding-top: 20px; */
+  background-attachment: fixed;
+}
+
+.book-bus {
+  margin-top: 10rem;
+  margin-left: 4rem;
+  width: 90%;
+  /* margin: auto; */
+  padding: 20px;
+  background: #f8f9fa;
+  color: black;
+  border-radius: 10px;
+}
+
+h2 {
+  /* text-align: center; */
+  /* color: black; */
+  font-size: 3rem;
+  color: red;
+  /* margin-bottom: 20px; */
+}
+
+table {
+  margin-top: 1.7rem;
+  margin-bottom: 1.5rem;
+  margin-left: 4rem;
+  width: 27rem;
+}
+
+th {
+  width: 160px;
+  padding-left: 1rem;
+  text-align: start;
+  color: white;
+  background-color: rgb(54, 214, 54);
+}
+
+td {
+  width: 160px;
+  padding-left: 1rem;
+  text-align: start;
+}
+
+.bus-name {
+  color: blue;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  gap: 10px; /* space between the two divs */
+  margin-top: 20px;
+  flex-wrap: wrap; /* responsive fallback */
+}
+
+.one {
+  flex: 2;
+  min-width: 300px;
+}
+
+.one #seats {
+  padding-left: 0.5rem;
+  padding-right: 0.1rem;
+}
+
+.two {
+  flex: 1;
+  /* min-width: 200px; */
+  padding-right: 20rem;
+  padding-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 15px;
+}
+
+.two button {
+  width: 100%;
+  height: 1.7rem;
+  color: white;
+  background-color: rgb(28, 106, 133);
+  border: solid 0.2rem black;
+}

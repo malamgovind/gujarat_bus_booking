@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #71bee2, #4153bb);
+  color: #fff;
+  line-height: 1.6;
+  min-height: 100vh;
+  padding: 20px 20px 20px 20px;
+  /* margin-top: 10rem; */
+  /* padding-top: 20px; */
+  background-attachment: fixed;
+}
+
+.search-results {
+  margin-top: 10rem;
+  margin-left: 4rem;
+  width: 90%;
+  /* margin: auto; */
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+
+  & h2 {
+    /* text-align: center; */
+    /* color: black; */
+  color: red;
+    font-size: 2rem;
+    /* margin-bottom: 20px; */
+  }
+
+  & h3 {
+    color: black;
+
+    & span {
+      color: red;
+    }
+  }
+}
+
+.search-results table {
+  margin-top: 2rem;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.search-results tr th {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+  background-color: rgb(67, 190, 67);
+  color: white;
+}
+
+.search-results td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+  color: black;
+}
+
+.book-btn {
+  display: inline-block;
+  padding: 6px 12px;
+  background: red;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.no-data {
+  text-align: center;
+  color: black;
+  font-size: 1.2rem;
+  margin-top: 20px;
+}
+.search-results .no-busbtn {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #4153bb;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+.filter-form {
+  margin: 20px 0;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.filter-form label {
+  font-weight: bold;
+  color: red;
+}
+.filter-form select,
+.filter-form input[type="text"],
+.filter-form input[type="date"] {
+  padding: 5px;
+}
+.filter-form button {
+  padding: 7px 12px;
+  cursor: pointer;
+  border-radius: 2rem;
+  -webkit-border-radius: 2rem;
+  -moz-border-radius: 2rem;
+  -ms-border-radius: 2rem;
+  -o-border-radius: 2rem;
+}
